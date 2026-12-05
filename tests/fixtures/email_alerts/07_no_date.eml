@@ -1,0 +1,16 @@
+From: GovTribe Alerts <alerts@govtribe.example>
+To: bids@client.example
+Subject: Your saved search
+Message-ID: <07@fixtures.biddue.example>
+X-BidDue-Synthetic:
+ SYNTHETIC test data; alert format is a GUESS, not a real email
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><head><style>.opportunity{border:1px solid #ccc}</style></head><body><h=
+2>New opportunities for you</h2><p>Your saved search <b>IT Services</b> found=
+ new opportunities.</p><div class=3D"opportunity"><h3><a href=3D"https://govt=
+ribe.example/x">Undated</a></h3><table><tr><td>Solicitation #</td><td>UNDATED=
+-0001</td></tr><tr><td>Due Date</td><td>12/01/2026</td></tr></table></div><hr=
+><p>Manage alerts | Unsubscribe</p></body></html>

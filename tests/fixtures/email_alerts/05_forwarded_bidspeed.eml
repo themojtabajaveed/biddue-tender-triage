@@ -1,0 +1,24 @@
+From: Client Ops <ops@client.example>
+To: bids@client.example
+Subject: Fwd: BidSpeed Daily Bid Alert (1 match)
+Date: Tue, 20 Oct 2026 08:00:00 -0400
+Message-ID: <05@fixtures.biddue.example>
+X-BidDue-Synthetic:
+ SYNTHETIC test data; alert format is a GUESS, not a real email
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+FYI
+
+---------- Forwarded message ---------
+From: BidSpeed <noreply@bidspeed.example>
+Date: Tue, Oct 20, 2026 at 7:30 AM
+Subject: BidSpeed Daily Bid Alert (1 match)
+
+1) SOLICITATION: 70Z023-26-Q-H0001
+   TITLE: Vessel Maintenance and Repair
+   AGENCY: DHS / US Coast Guard
+   TYPE: Presolicitation
+   NAICS: 336611 | SET-ASIDE: 8(a)
+   RESPONSE DATE: 11/20/2026

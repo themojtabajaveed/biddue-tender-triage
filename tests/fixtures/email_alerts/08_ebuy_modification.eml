@@ -1,0 +1,18 @@
+From: GSA eBuy <ebuy-notifications@ebuy.example>
+To: bids@client.example
+Subject: RFQ Modified: RFQ1789012 - Modification #1
+Date: Tue, 20 Oct 2026 10:00:00 -0500
+Message-ID: <08@fixtures.biddue.example>
+X-BidDue-Synthetic:
+ SYNTHETIC test data; alert format is a GUESS, not a real email
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+RFQ ID: RFQ1789012
+RFQ Title: Data Analytics Platform
+Issuing Agency: Department of Agriculture
+Category: 54151S
+Close Date: 11/06/2026 02:00 PM CT
+Description: Cloud-hosted analytics platform for crop reporting.
+Includes data migration from legacy systems.

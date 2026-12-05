@@ -1,0 +1,57 @@
+== 1. Intake: recorded UK pages, synthetic UK pages, synthetic US alert emails
+[uk_fts] ok: fetched 10, new 1, updated 0, unchanged 0, duplicates 0, conflicts 0, raw-only 9, rejected 0, documents 0, requests 3
+[uk_fts] ok: fetched 8, new 4, updated 1, unchanged 1, duplicates 0, conflicts 0, raw-only 1, rejected 1, documents 0, requests 2
+[us_email_alerts] ok: fetched 15, new 5, updated 2, unchanged 0, duplicates 2, conflicts 1, raw-only 1, rejected 4, documents 9, requests 0
+
+== 2. Scoring: the buyer's rules + live AI soft criteria
+ruleset: Example GovCon IT services (synthetic buyer) v1 (fab36f01f19a) · now 2026-10-20 12:00 UTC
+T1  100  us_email_alerts:W912DY26R0012  Cloud Migration Support Services
+T2   85  us_email_alerts:36C10B26Q0101  Help Desk Support Services
+T2   85  us_email_alerts:RFQ1789012  Data Analytics Platform
+T3   35  uk_fts:ocds-h6vhtk-SYN001  Cloud migration and Microsoft 365 support [forced: not_us]
+T3   15  us_email_alerts:70Z02326QH0001  Vessel Maintenance and Repair [forced: restricted_set_aside]
+T3   15  uk_fts:ocds-h6vhtk-078b5a  CCHA 0328 Legal Services Framework for Land and Development [forced: not_us]
+T3    0  us_email_alerts:FP-B4CC93EA46AA4E7A  Website Modernization
+T3    0  uk_fts:ocds-h6vhtk-SYN002  Grounds maintenance framework [forced: not_us]
+T3    0  uk_fts:ocds-h6vhtk-SYN004  Vehicle telematics [forced: not_us]
+T3    0  uk_fts:ocds-h6vhtk-SYN005  <script>alert('x')</script> Website redesign [forced: not_us]
+
+== 3. Replay against (synthetic) past picks, each notice scored 3 times
+========================================================================
+ BidDue replay: SYNTHETIC / SAMPLE DATA ONLY (no client data)
+========================================================================
+ Rules: Example GovCon IT services (synthetic buyer) v1 (fab36f01f19a)
+ Mapping: T1, T2 = bid, others = no_bid (fixed before the run)
+ Data: 2 recorded UK pages + synthetic UK pages + 9 synthetic US alert
+   emails
+ Labels: 10 items scored (5 tune, 5 held out); 1 label not found
+------------------------------------------------------------------------
+ What happened
+   6 of 10 notices stopped by a hard rule (no AI call)
+   1 held back from the AI: instruction-like wording in the notice
+   3 notices answered by the AI, each with a quote checked by code
+   AI gemini-3.5-flash-lite: 9 calls sent by this replay, 0 failed, 0
+     unusable, 0 reused from cache
+   AI rule results: 4 hit, 2 miss, 0 unsupported, 14 skipped, 0 unknown
+------------------------------------------------------------------------
+ Headline: held-out items
+   Agreement with past picks   3/5 = 60%
+   95% range                   23% to 88%
+   Always saying 'no_bid'      60%
+   Cohen's kappa               0.17
+   Buyer bid:    rules bid 1, rules no_bid 1
+   Buyer no_bid: rules bid 1, rules no_bid 2
+   (tuning items, expect better: 5/5 = 100%)
+------------------------------------------------------------------------
+ Same notice scored 3x
+   Same tier every time        10/10 items
+   Same AI answer every time   6/6 notice-question pairs
+------------------------------------------------------------------------
+ Reading it
+   - Small sample: 5 items. One item moves agreement by 20 points; the
+     95% range above is the honest figure.
+   - No better than always saying 'no_bid'.
+   - This is replay agreement with past human picks, not accuracy.
+   - Synthetic labels and sample notices: it shows the method, not
+     results.
+========================================================================

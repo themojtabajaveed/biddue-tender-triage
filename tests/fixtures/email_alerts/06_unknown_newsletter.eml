@@ -1,0 +1,12 @@
+From: Vendor News <news@vendor.example>
+To: bids@client.example
+Subject: October newsletter
+Date: Mon, 19 Oct 2026 12:00:00 -0400
+Message-ID: <06@fixtures.biddue.example>
+X-BidDue-Synthetic:
+ SYNTHETIC test data; alert format is a GUESS, not a real email
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Ten tips for winning more bids. Solicitation: read the instructions.

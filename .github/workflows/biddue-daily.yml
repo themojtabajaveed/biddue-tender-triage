@@ -1,0 +1,73 @@
+# BidDue daily run. MANUAL ONLY until the owner says yes to a schedule.
+# To switch the schedule on, uncomment `schedule:` below (times are UTC):
+#   10:15 UTC = 06:15 ET in daylight time, 05:15 ET in winter: digest lands before 08:00 ET.
+#   :40 past each hour, 12:40-22:40 UTC on weekdays: same-day T1 alerts in US working hours.
+#   These times were chosen for US buyers; choose UK times before switching on for UK use.
+# Minutes: ~2 per run; a private repo's free allowance covers this (check your plan).
+# Store: set the repository secret BIDDUE_DB to a postgresql:// URL (e.g. Supabase) to keep
+# state in Postgres. Without it, a SQLite file is carried between runs with actions/cache,
+# which GitHub can evict.
+name: BidDue daily
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "digest or alerts"
+        default: digest
+        type: choice
+        options: [digest, alerts]
+  # schedule:
+  #   - cron: "15 10 * * *"
+  #   - cron: "40 12-22 * * 1-5"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: biddue-daily
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install ".[postgres]"
+      - name: Restore the store
+        uses: actions/cache/restore@v4
+        with:
+          path: biddue.db
+          key: biddue-db-${{ github.run_id }}
+          restore-keys: biddue-db-
+      - name: Ingest UK Find a Tender
+        env:
+          BIDDUE_DB: ${{ secrets.BIDDUE_DB }}
+        # A partial, failed or refused ingest still lets the digest run on what is stored, but
+        # the run summary shows a warning rather than passing quietly.
+        run: |
+          python -m biddue ingest --source uk_fts \
+            || echo "::warning::ingest did not finish cleanly (partial, failed or refused); see the log above"
+      - name: Score and write
+        env:
+          BIDDUE_DB: ${{ secrets.BIDDUE_DB }}
+        # Rules only: no GEMINI_API_KEY is configured for this workflow, so AI rules show
+        # "unknown". Files only: the digest and alerts are uploaded as an artifact, not sent.
+        run: |
+          python -m biddue ${{ inputs.mode || 'digest' }} \
+            --rules config/rules/example_uk_building_services.yaml --out out
+      - name: Save the store
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: biddue.db
+          key: biddue-db-${{ github.run_id }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: biddue-${{ inputs.mode || 'digest' }}-${{ github.run_id }}
+          path: out/
+          retention-days: 14

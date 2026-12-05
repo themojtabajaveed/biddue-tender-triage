@@ -1,0 +1,942 @@
+{
+    "uri": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages?limit=5&updatedFrom=2026-10-19T09:00:00&updatedTo=2026-10-20T09:00:00",
+    "version": "1.1",
+    "extensions": [
+        "https://standard.open-contracting.org/profiles/eu/latest/en/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_amendment_rationale_classifications_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_budget_breakdown_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_contract_completion_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_documentation_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_pagination_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_suitability_extension/master/extension.json",
+        "https://raw.githubusercontent.com/portaledcahn/ocds_Links_extension/main/extension.json",
+        "https://raw.githubusercontent.com/cabinetoffice/ocds_uk_extension/main/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_performance_failures_extension/master/extension.json"
+    ],
+    "publishedDate": "2026-10-20T08:51:21+01:00",
+    "publisher": {
+        "name": "Cabinet Office",
+        "scheme": "GB-GOR",
+        "uid": "D2",
+        "uri": "https://www.gov.uk/government/organisations/cabinet-office"
+    },
+    "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "publicationPolicy": "https://www.gov.uk/government/publications/open-contracting",
+    "releases": [
+        {
+            "ocid": "ocds-h6vhtk-078b5a",
+            "id": "098747-2026",
+            "tag": [
+                "tender"
+            ],
+            "date": "2026-10-20T08:51:21+01:00",
+            "initiationType": "tender",
+            "parties": [
+                {
+                    "name": "Castles and Coasts",
+                    "id": "GB-COH-RS007617",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "RS007617"
+                    },
+                    "address": {
+                        "streetAddress": "Arcadia House, Balliol Business Park",
+                        "locality": "Newcastle Upon Tyne",
+                        "postalCode": "NE12 8EW",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKC22"
+                    },
+                    "contactPoint": {
+                        "name": "[redacted]",
+                        "email": "[redacted]",
+                        "telephone": "[redacted]"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "https://castlesandcoasts.co.uk/",
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthoritySubCentralGovernment",
+                                "description": "Public authority - sub-central government"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-COH-RS007617",
+                "name": "Castles and Coasts"
+            },
+            "tender": {
+                "id": "CCHA-0328",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "CCHA 0328 Legal Services Framework for Land and Development",
+                "description": "Castes and Coasts Housing Association invites tenders for Land and Development legal services. This procurement replaces Lot 1 of the previous CCHA - 0315 legal services framework tender and included revised pricing approach, as detailed in the tender documents.",
+                "status": "active",
+                "items": [
+                    {
+                        "id": "1",
+                        "additionalClassifications": [
+                            {
+                                "scheme": "CPV",
+                                "id": "72000000",
+                                "description": "IT services: consulting, software development, Internet and support"
+                            }
+                        ],
+                        "deliveryAddresses": [
+                            {
+                                "region": "UK",
+                                "country": "GB",
+                                "countryName": "United Kingdom"
+                            }
+                        ],
+                        "relatedLot": "1"
+                    }
+                ],
+                "value": {
+                    "amountGross": 780000,
+                    "amount": 650000,
+                    "currency": "GBP"
+                },
+                "procurementMethod": "open",
+                "procurementMethodDetails": "Open procedure",
+                "mainProcurementCategory": "services",
+                "aboveThreshold": true,
+                "submissionMethodDetails": "https://procontract.due-north.com/",
+                "submissionTerms": {
+                    "electronicSubmissionPolicy": "allowed",
+                    "languages": [
+                        "en"
+                    ]
+                },
+                "expressionOfInterestDeadline": "2026-11-24T12:00:00Z",
+                "enquiryPeriod": {
+                    "endDate": "2026-11-17T12:00:00Z"
+                },
+                "awardPeriod": {
+                    "endDate": "2026-12-18T23:59:59+00:00"
+                },
+                "lots": [
+                    {
+                        "id": "1",
+                        "status": "active",
+                        "value": {
+                            "amountGross": 780000,
+                            "amount": 650000,
+                            "currency": "GBP"
+                        },
+                        "awardCriteria": {
+                            "weightingDescription": "Quality and price will be evaluated using the criteria, weightings and methodology set out in the Invitation to Tender (ITT).",
+                            "criteria": [
+                                {
+                                    "type": "quality",
+                                    "name": "Quality Questionnaire ",
+                                    "description": "Responses to the quality questions will be evaluated in accordance with the ITT."
+                                },
+                                {
+                                    "type": "price",
+                                    "name": "Price",
+                                    "description": "The completed pricing schedule will be evaluated in accordance with the ITT."
+                                }
+                            ]
+                        },
+                        "suitability": {
+                            "sme": true,
+                            "vcse": true
+                        },
+                        "contractPeriod": {
+                            "startDate": "2027-01-18T00:00:00+00:00",
+                            "endDate": "2030-01-17T23:59:59+00:00",
+                            "maxExtentDate": "2031-01-17T23:59:59+00:00"
+                        },
+                        "hasRenewal": true,
+                        "renewal": {
+                            "description": "The framework will run for an initial 36 months. CCHA may extend it for a further 12 months, giving a maximum duration of 48 months."
+                        }
+                    }
+                ],
+                "documents": [
+                    {
+                        "id": "conflictOfInterest",
+                        "documentType": "conflictOfInterest"
+                    },
+                    {
+                        "id": "098747-2026",
+                        "documentType": "tenderNotice",
+                        "noticeType": "UK4",
+                        "description": "Tender notice on Find a Tender",
+                        "url": "https://www.find-tender.service.gov.uk/Notice/098747-2026",
+                        "datePublished": "2026-10-20T08:51:21+01:00",
+                        "format": "text/html"
+                    }
+                ]
+            },
+            "language": "en"
+        },
+        {
+            "ocid": "ocds-h6vhtk-078b59",
+            "buyerID": [],
+            "id": "098746-2026",
+            "tag": [
+                "award",
+                "contract"
+            ],
+            "date": "2026-10-20T08:49:11+01:00",
+            "initiationType": "tender",
+            "parties": [
+                {
+                    "name": "COUNTY DURHAM AND DARLINGTON NHS FOUNDATION TRUST",
+                    "id": "GB-NHS-RXP",
+                    "identifier": {
+                        "scheme": "GB-NHS",
+                        "id": "RXP"
+                    },
+                    "additionalIdentifiers": [
+                        {
+                            "scheme": "GB-PPON",
+                            "id": "PQLT-2871-PCJY"
+                        }
+                    ],
+                    "address": {
+                        "streetAddress": "Hollyhurst Road",
+                        "locality": "Darlington",
+                        "postalCode": "DL3 6HX",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKC13"
+                    },
+                    "contactPoint": {
+                        "email": "[redacted]"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "http://www.cddft.nhs.uk",
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthorityCentralGovernment",
+                                "description": "Public authority - central government"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "NORTH CUMBRIA INTEGRATED CARE NHS FOUNDATION TRUST",
+                    "id": "GB-NHS-RNN",
+                    "identifier": {
+                        "scheme": "GB-NHS",
+                        "id": "RNN"
+                    },
+                    "additionalIdentifiers": [
+                        {
+                            "scheme": "GB-PPON",
+                            "id": "PDXN-7482-RVVM"
+                        }
+                    ],
+                    "address": {
+                        "streetAddress": "Cumberland Infirmary, NCIC Trust HQ, Pillars Building, Infirmary Street",
+                        "locality": "Carlisle",
+                        "postalCode": "CA2 7HY",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKD12"
+                    },
+                    "contactPoint": {
+                        "email": "[redacted]"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "url": "https://www.ncic.nhs.uk/",
+                        "scale": "large",
+                        "vcse": false
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-NHS-RXP",
+                "name": "COUNTY DURHAM AND DARLINGTON NHS FOUNDATION TRUST"
+            },
+            "tender": {
+                "id": "C484354",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "Provision of Infection Sciences Laboratory Testing",
+                "description": "County Durham and Darlington NHS Foundation Trust (CDDFT) intend to award a contract via Direct Award Process C under Provider Selection Regime 2023 to North Cumbria Integrated Care NHS Foundation Trust for the provision of Infection Sciences Laboratory Testing that cannot be provided in-house. This is to be for a period of  29 months with 2 x 12 months optional extension.",
+                "status": "complete",
+                "procurementMethod": "direct",
+                "procurementMethodDetails": "Below threshold - without competition",
+                "lots": [
+                    {
+                        "id": "1",
+                        "status": "complete",
+                        "description": null
+                    }
+                ]
+            },
+            "awards": [
+                {
+                    "id": "1",
+                    "title": "Provision of Infection Sciences Laboratory Testing",
+                    "status": "active",
+                    "date": "2026-09-28T00:00:00+01:00",
+                    "value": {
+                        "amountGross": 131708.33,
+                        "amount": 131708.33,
+                        "currency": "GBP"
+                    },
+                    "mainProcurementCategory": "services",
+                    "aboveThreshold": false,
+                    "suppliers": [
+                        {
+                            "id": "GB-NHS-RNN",
+                            "name": "NORTH CUMBRIA INTEGRATED CARE NHS FOUNDATION TRUST"
+                        }
+                    ],
+                    "items": [
+                        {
+                            "id": "1",
+                            "additionalClassifications": [
+                                {
+                                    "scheme": "CPV",
+                                    "id": "85111800",
+                                    "description": "Pathology services"
+                                }
+                            ],
+                            "deliveryAddresses": [
+                                {
+                                    "region": "UKC",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                }
+                            ],
+                            "relatedLot": "1"
+                        }
+                    ],
+                    "contractPeriod": {
+                        "startDate": "2026-11-01T00:00:00Z",
+                        "endDate": "2029-03-31T23:59:59+01:00",
+                        "maxExtentDate": "2031-03-31T23:59:59+01:00"
+                    },
+                    "hasRenewal": true,
+                    "renewal": {
+                        "description": "2 x 12 months"
+                    },
+                    "relatedLots": [
+                        "1"
+                    ],
+                    "documents": [
+                        {
+                            "id": "098746-2026",
+                            "documentType": "awardNotice",
+                            "noticeType": "UK6",
+                            "description": "Contract award notice on Find a Tender",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/098746-2026",
+                            "datePublished": "2026-10-20T08:49:11+01:00",
+                            "format": "text/html"
+                        }
+                    ],
+                    "milestones": [
+                        {
+                            "id": "1",
+                            "type": "futureSignatureDate",
+                            "dueDate": "2026-10-30T23:59:59Z",
+                            "status": "scheduled"
+                        }
+                    ]
+                }
+            ],
+            "language": "en"
+        },
+        {
+            "buyerID": [],
+            "id": "098745-2026",
+            "tag": [
+                "award",
+                "contract"
+            ],
+            "date": "2026-10-20T08:47:54+01:00",
+            "initiationType": "tender",
+            "ocid": "ocds-h6vhtk-05d399",
+            "parties": [
+                {
+                    "name": "Consumer Council for Water",
+                    "id": "GB-PPON-PCLM-3677-JYML",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PCLM-3677-JYML"
+                    },
+                    "address": {
+                        "streetAddress": "23 Stephenson Street",
+                        "locality": "Birmingham",
+                        "postalCode": "B2 4BH",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKG31"
+                    },
+                    "contactPoint": {
+                        "name": "[redacted]",
+                        "email": "[redacted]"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthorityCentralGovernment",
+                                "description": "Public authority - central government"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "GI GROUP RECRUITMENT LTD",
+                    "id": "GB-COH-01949160",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "01949160"
+                    },
+                    "additionalIdentifiers": [
+                        {
+                            "scheme": "GB-PPON",
+                            "id": "PRCN-4716-PDQL"
+                        }
+                    ],
+                    "address": {
+                        "streetAddress": "Unit A The Glass Yard",
+                        "locality": "Chesterfield",
+                        "postalCode": "S41 8JY",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKF12"
+                    },
+                    "contactPoint": {
+                        "email": "[redacted]"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "url": "https://uk.gigroup.com/employers/key-sectors/public-sector/",
+                        "scale": "large",
+                        "vcse": false,
+                        "publicServiceMissionOrganization": false,
+                        "shelteredWorkshop": false
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PCLM-3677-JYML",
+                "name": "Consumer Council for Water"
+            },
+            "tender": {
+                "id": "25-004",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "Recruitment Partner Renewal",
+                "description": "CCW is looking for a recruitment agency to become a strategic partner to get us the right talent and at the right time. This includes - \nAn agile partner who can attract talent for all business streams. \nA proactive dedicated team to provide insight and correct solutions first time round. \nAttract and deliver high quality candidates.  \nDevelop a close working relationship to develop brand identity and really get to know CCW recruitment requirements.",
+                "status": "complete",
+                "procurementMethod": "open",
+                "procurementMethodDetails": "Open procedure",
+                "lots": [
+                    {
+                        "id": "1",
+                        "status": "complete",
+                        "description": null
+                    }
+                ],
+                "documents": [
+                    {
+                        "id": "conflictOfInterest",
+                        "documentType": "conflictOfInterest",
+                        "description": "Not published"
+                    }
+                ]
+            },
+            "awards": [
+                {
+                    "id": "1",
+                    "status": "active",
+                    "mainProcurementCategory": "services",
+                    "suppliers": [
+                        {
+                            "id": "GB-COH-01949160",
+                            "name": "GI GROUP RECRUITMENT LTD"
+                        }
+                    ],
+                    "items": [
+                        {
+                            "id": "1",
+                            "additionalClassifications": [
+                                {
+                                    "scheme": "CPV",
+                                    "id": "79600000",
+                                    "description": "Recruitment services"
+                                }
+                            ],
+                            "deliveryAddresses": [
+                                {
+                                    "region": "UKC",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                },
+                                {
+                                    "region": "UKD",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                },
+                                {
+                                    "region": "UKE",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                },
+                                {
+                                    "region": "UKF",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                },
+                                {
+                                    "region": "UKG",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                },
+                                {
+                                    "region": "UKH",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                },
+                                {
+                                    "region": "UKI",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                },
+                                {
+                                    "region": "UKJ",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                },
+                                {
+                                    "region": "UKK",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                },
+                                {
+                                    "region": "UKL",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                }
+                            ],
+                            "relatedLot": "1"
+                        }
+                    ],
+                    "relatedLots": [
+                        "1"
+                    ]
+                }
+            ],
+            "contracts": [
+                {
+                    "id": "1",
+                    "awardID": "1",
+                    "title": "Recruitment Partner Renewal",
+                    "status": "active",
+                    "period": {
+                        "startDate": "2026-03-01T00:00:00Z",
+                        "endDate": "2028-02-28T23:59:59Z",
+                        "maxExtentDate": "2030-02-28T23:59:59Z"
+                    },
+                    "hasRenewal": true,
+                    "renewal": {
+                        "description": "Further period up to two twelve-month periods. \nOn a one + one basis.  \nExtension exercised where the Buyer gives the Supplier no less than 3 Months' written notice before this Contract expires"
+                    },
+                    "value": {
+                        "amountGross": 460000,
+                        "amount": 368000,
+                        "currency": "GBP"
+                    },
+                    "aboveThreshold": true,
+                    "dateSigned": "2026-03-01T00:00:00Z",
+                    "documents": [
+                        {
+                            "id": "A-24369",
+                            "documentType": "contractSigned",
+                            "description": "Signed mid-tier award form.",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/Attachment/A-24369",
+                            "format": "application/pdf"
+                        },
+                        {
+                            "id": "098745-2026",
+                            "documentType": "contractNotice",
+                            "noticeType": "UK7",
+                            "description": "Contract details notice on Find a Tender",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/098745-2026",
+                            "datePublished": "2026-10-20T08:47:54+01:00",
+                            "format": "text/html"
+                        }
+                    ],
+                    "noAgreedMetricsRationale": "As this is a recruitment call off contract and each campaign is a partnership no overall targets set as they are decided at each recruitment.",
+                    "statusDetails": null
+                }
+            ],
+            "language": "en"
+        },
+        {
+            "buyerID": [],
+            "id": "098744-2026",
+            "tag": [
+                "award",
+                "contract"
+            ],
+            "date": "2026-10-20T08:47:19+01:00",
+            "initiationType": "tender",
+            "ocid": "ocds-h6vhtk-06db83",
+            "parties": [
+                {
+                    "name": "Waste & Resources Action Programme",
+                    "id": "GB-PPON-PCTJ-5948-ZJZV",
+                    "identifier": {
+                        "scheme": "GB-PPON",
+                        "id": "PCTJ-5948-ZJZV"
+                    },
+                    "address": {
+                        "streetAddress": "Ground Floor, Blenheim Court, 19 George Street",
+                        "locality": "Banbury",
+                        "postalCode": "OX16 5BH",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKJ14"
+                    },
+                    "contactPoint": {
+                        "name": "[redacted]",
+                        "email": "[redacted]",
+                        "telephone": "[redacted]"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicUndertaking",
+                                "description": "Public undertaking"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "First Actuarial LLP",
+                    "id": "GB-COH-OC348086",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "OC348086"
+                    },
+                    "address": {
+                        "streetAddress": "Mayesbrook House, Lawnswood Business Park",
+                        "locality": "Leeds",
+                        "postalCode": "LS16 6QY",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKE42"
+                    },
+                    "contactPoint": {
+                        "name": "[redacted]",
+                        "email": "[redacted]",
+                        "telephone": "[redacted]"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "scale": "large",
+                        "vcse": false
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-PPON-PCTJ-5948-ZJZV",
+                "name": "Waste & Resources Action Programme"
+            },
+            "tender": {
+                "id": "PRC290",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "Pensions Advisor",
+                "description": "WRAP is seeking to appoint an experienced, independent pensions adviser to provide strategic, governance and member engagement support for its Group Personal Pension arrangement.\nThe appointed adviser will work collaboratively with WRAP's Pensions Forum, HR and Finance teams to ensure the scheme remains well governed, compliant with legislative and regulatory requirements, represents good value for members, and continues to support employee financial wellbeing.\nThe successful supplier should demonstrate a proactive approach, bringing market insight, innovation and best practice rather than solely responding to requests.",
+                "status": "complete",
+                "procurementMethod": "open",
+                "procurementMethodDetails": "Below threshold - open competition",
+                "lots": [
+                    {
+                        "id": "1",
+                        "status": "complete",
+                        "description": null
+                    }
+                ]
+            },
+            "awards": [
+                {
+                    "id": "1",
+                    "status": "active",
+                    "mainProcurementCategory": "services",
+                    "suppliers": [
+                        {
+                            "id": "GB-COH-OC348086",
+                            "name": "First Actuarial LLP"
+                        }
+                    ],
+                    "items": [
+                        {
+                            "id": "1",
+                            "additionalClassifications": [
+                                {
+                                    "scheme": "CPV",
+                                    "id": "66520000",
+                                    "description": "Pension services"
+                                }
+                            ],
+                            "relatedLot": "1"
+                        }
+                    ],
+                    "relatedLots": [
+                        "1"
+                    ]
+                }
+            ],
+            "contracts": [
+                {
+                    "id": "1",
+                    "awardID": "1",
+                    "status": "active",
+                    "period": {
+                        "startDate": "2026-10-19T00:00:00+01:00",
+                        "endDate": "2028-09-30T23:59:59+01:00",
+                        "maxExtentDate": "2030-09-30T23:59:59+01:00"
+                    },
+                    "hasRenewal": true,
+                    "renewal": {
+                        "description": "1x 2 year optional extension, if utilised."
+                    },
+                    "value": {
+                        "amountGross": 101960.0,
+                        "currency": "GBP"
+                    },
+                    "aboveThreshold": false,
+                    "dateSigned": "2026-10-16T00:00:00+01:00",
+                    "statusDetails": null,
+                    "documents": [
+                        {
+                            "id": "098744-2026",
+                            "documentType": "contractNotice",
+                            "noticeType": "UK7",
+                            "description": "Contract details notice on Find a Tender",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/098744-2026",
+                            "datePublished": "2026-10-20T08:47:19+01:00",
+                            "format": "text/html"
+                        }
+                    ]
+                }
+            ],
+            "language": "en"
+        },
+        {
+            "ocid": "ocds-h6vhtk-078b58",
+            "buyerID": [],
+            "id": "098743-2026",
+            "tag": [
+                "award",
+                "contract"
+            ],
+            "date": "2026-10-20T08:39:47+01:00",
+            "initiationType": "tender",
+            "parties": [
+                {
+                    "name": "MEDWAY NHS FOUNDATION TRUST",
+                    "id": "GB-NHS-RPA",
+                    "identifier": {
+                        "scheme": "GB-NHS",
+                        "id": "RPA"
+                    },
+                    "additionalIdentifiers": [
+                        {
+                            "scheme": "GB-PPON",
+                            "id": "PGVY-4831-CRNZ"
+                        }
+                    ],
+                    "address": {
+                        "streetAddress": "Green Zone, Level 1, Medway Maritime Hospital Windmill Road",
+                        "locality": "Gillingham",
+                        "postalCode": "ME7 5NY",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKJ41"
+                    },
+                    "contactPoint": {
+                        "email": "[redacted]"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "classifications": [
+                            {
+                                "scheme": "UK_CA_TYPE",
+                                "id": "publicAuthorityCentralGovernment",
+                                "description": "Public authority - central government"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "ID MEDICAL GROUP LIMITED",
+                    "id": "GB-COH-03829536",
+                    "identifier": {
+                        "scheme": "GB-COH",
+                        "id": "03829536"
+                    },
+                    "additionalIdentifiers": [
+                        {
+                            "scheme": "GB-PPON",
+                            "id": "PBLZ-9921-YTRW"
+                        }
+                    ],
+                    "address": {
+                        "streetAddress": "Unit 2, Mill Square, Featherstone Road",
+                        "locality": "Milton Keynes",
+                        "postalCode": "MK12 5ZD",
+                        "country": "GB",
+                        "countryName": "United Kingdom",
+                        "region": "UKJ12"
+                    },
+                    "contactPoint": {
+                        "email": "[redacted]"
+                    },
+                    "roles": [
+                        "supplier"
+                    ],
+                    "details": {
+                        "url": "https://www.id-medical.com",
+                        "scale": "large",
+                        "vcse": false
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-NHS-RPA",
+                "name": "MEDWAY NHS FOUNDATION TRUST"
+            },
+            "tender": {
+                "id": "ocds-h6vhtk-078b58",
+                "legalBasis": {
+                    "id": "2023/54",
+                    "scheme": "UKPGA",
+                    "uri": "https://www.legislation.gov.uk/ukpga/2023/54/contents"
+                },
+                "title": "nursing provision",
+                "description": "Provision of nurses for period - August 270006128",
+                "status": "complete",
+                "procurementMethod": "direct",
+                "procurementMethodDetails": "Below threshold - without competition",
+                "lots": [
+                    {
+                        "id": "1",
+                        "status": "complete",
+                        "description": null
+                    }
+                ]
+            },
+            "awards": [
+                {
+                    "id": "1",
+                    "status": "active",
+                    "mainProcurementCategory": "services",
+                    "suppliers": [
+                        {
+                            "id": "GB-COH-03829536",
+                            "name": "ID MEDICAL GROUP LIMITED"
+                        }
+                    ],
+                    "items": [
+                        {
+                            "id": "1",
+                            "additionalClassifications": [
+                                {
+                                    "scheme": "CPV",
+                                    "id": "79624000",
+                                    "description": "Supply services of nursing personnel"
+                                }
+                            ],
+                            "deliveryAddresses": [
+                                {
+                                    "region": "UK",
+                                    "country": "GB",
+                                    "countryName": "United Kingdom"
+                                }
+                            ],
+                            "relatedLot": "1"
+                        }
+                    ],
+                    "relatedLots": [
+                        "1"
+                    ]
+                }
+            ],
+            "contracts": [
+                {
+                    "id": "1",
+                    "awardID": "1",
+                    "status": "active",
+                    "period": {
+                        "startDate": "2026-10-20T00:00:00+01:00",
+                        "endDate": "2026-10-20T23:59:59+01:00"
+                    },
+                    "value": {
+                        "amountGross": 14700,
+                        "amount": 11760,
+                        "currency": "GBP"
+                    },
+                    "aboveThreshold": false,
+                    "dateSigned": "2026-10-20T00:00:00+01:00",
+                    "statusDetails": null,
+                    "documents": [
+                        {
+                            "id": "098743-2026",
+                            "documentType": "contractNotice",
+                            "noticeType": "UK7",
+                            "description": "Contract details notice on Find a Tender",
+                            "url": "https://www.find-tender.service.gov.uk/Notice/098743-2026",
+                            "datePublished": "2026-10-20T08:39:47+01:00",
+                            "format": "text/html"
+                        }
+                    ]
+                }
+            ],
+            "language": "en"
+        }
+    ],
+    "links": {
+        "next": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages?limit=5&updatedFrom=2026-10-19T09:00:00&updatedTo=2026-10-20T09:00:00&cursor=dXBkYXRlZEZyb209MjAyNi0xMC0xOVQwOTowMDowMHx1cGRhdGVkVG89MjAyNi0xMC0yMFQwOTowMDowMHxuZXh0Q3Vyc29yPTc1MTE2MA=="
+    }
+}

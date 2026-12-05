@@ -1,0 +1,196 @@
+{
+ "ocid": "ocds-h6vhtk-06f476",
+ "id": "084863-2026",
+ "date": "2026-09-08T13:00:10+01:00",
+ "tag": [
+  "tender"
+ ],
+ "description": "NOTE: To register your interest in this notice and obtain any additional information please visit the Public Contracts Scotland Web Site at https://www.publiccontractsscotland.gov.uk/Search/Search_Switch.aspx?ID=842316.\nThe buyer has indicated that it will accept electronic responses to this notice via the Postbox facility. A user guide is available at https://www.publiccontractsscotland.gov.uk/sitehelp/help_guides.aspx.\nSuppliers are advised to allow adequate time for uploading documents and to dispatch the electronic response well in advance of the closing time to avoid any last minute problems.\n(SC Ref:842316)",
+ "initiationType": "tender",
+ "tender": {
+  "id": "ocds-h6vhtk-06f476",
+  "legalBasis": {
+   "id": "32014L0024",
+   "scheme": "CELEX"
+  },
+  "title": "CivTech 12.1 - How can digital technologies assist people living with substance use issues (and their families/friends) to easily connect with trusted help and substance use support when services are unavailable?",
+  "status": "active",
+  "classification": {
+   "scheme": "CPV",
+   "id": "73000000",
+   "description": "Research and development services and related consultancy services"
+  },
+  "mainProcurementCategory": "services",
+  "description": "Scotland has the highest drug and alcohol related death rates in the UK and Europe.\nPeople with substance use issues (PWSUI) often need help outside normal 'office' hours or from a distance from offices, and support is not uniformly available throughout Scotland. The support landscape in Scotland is fragmented, hard to navigate, and varies by locality.\nWhen support isn’t readily available (or isn’t trusted), people and their families and friends often default to emergency services or remain unsupported. As a result, those who use substances often experience avoidable crisis escalation, or remain in extremely difficult situations, and support services miss opportunities for early, harm-reducing interventions.\nThe Preventing Harm, Promoting Recovery: Scotland’s Alcohol & Drugs Strategic Plan 2026 – 2035 specifically addresses the crucial need to tackle early intervention and widen an individual’s ‘circle of support’. This ‘circle of support’ is at the heart of this Challenge, and a successful solution would enable people to access the right support sooner, regardless of locality. It should harness the power of existing trusted services, family and community to reduce avoidable demand on emergency and NHS services – and if possible, create a ‘feedback loop’ of learning, intelligence and insight so that the overall issue can be tackled in a continually improving manner.",
+  "value": {
+   "amount": 650000,
+   "currency": "GBP"
+  },
+  "lots": [
+   {
+    "id": "1",
+    "description": "About CivTech\nCivTech’s mission is to drive daring and innovation in the public sector by collaboratively solving Challenges that make people’s lives better – and in doing so create generations of sustainable, high growth businesses.\nCivTech brings together public sector expertise and private sector innovation to solve real problems, develop new products, and deliver better, faster and easier services for everyone. Central to the approach is co-production with the citizen.\nPart of the Scottish Government’s Directorate for Digital, CivTech’s approach is helping transform public sector engagement with tech and innovation, delivering significant benefits to public services, producing genuine uplifts for the Scottish economy - and along the way, making lives better.\nAcross the country there are problems public sector organisations would like to solve and in the current environment the need for smart, efficient and effective products has never been greater. The Scottish Government is aware innovation is a good way to create them and is committed to ensuring a large part of its tech spend goes to innovative businesses - whatever stage they’re at, or size they are.\nThis is where CivTech comes in.\nThe CivTech Innovation Flow is designed to create products as quickly and effectively as possible, and uses a true Accelerator model at the heart of its Innovation Flow model. For you – whether you’re an individual, team or company – it’s an opportunity to take on a Challenge, solve it, and win contracts with a blue-chip public sector organisation. You’ll build a product, and a business to take it as far as possible. Because here’s the kicker: the Challenges we issue aren’t ‘single organisation’ problems – most of the problems we are solving exist worldwide.\nIn short: Open Challenges are set. Any organisation, team or individual can respond. Applications are assessed, and shortlisted proposals go into an Exploration Stage where they’re developed further together with the Challenge Sponsor and the CivTech [for which participating applicants are paid]. The best go through to the Accelerator – a period of intensive work to create the solution, and through CivTech’s unique business growth workshop system, a business capable of taking the product to the world.\nPlease visit our website for information on CivTech and how to get involved:\nhttps://www.civtech.scot/how-to-apply-civtech-12\nhttps://www.civtech.scot/civtech-12-challenge-1-connected-support-for-people-affected-by-substance-use",
+    "awardCriteria": {
+     "criteria": [
+      {
+       "name": "Technical",
+       "type": "quality",
+       "description": "100"
+      },
+      {
+       "type": "price",
+       "description": "0"
+      }
+     ]
+    },
+    "value": {
+     "amount": 650000,
+     "currency": "GBP"
+    },
+    "contractPeriod": {
+     "durationInDays": 720
+    },
+    "hasRenewal": true,
+    "renewal": {
+     "description": "Extensions may be required in order to deliver this work"
+    },
+    "submissionTerms": {
+     "variantPolicy": "notAllowed"
+    },
+    "hasOptions": false,
+    "status": "active"
+   }
+  ],
+  "items": [
+   {
+    "id": "1",
+    "additionalClassifications": [
+     {
+      "scheme": "CPV",
+      "id": "72222300",
+      "description": "Information technology services"
+     },
+     {
+      "scheme": "CPV",
+      "id": "33693300",
+      "description": "Addiction treatment"
+     }
+    ],
+    "deliveryAddresses": [
+     {
+      "region": "UKM"
+     }
+    ],
+    "relatedLot": "1"
+   }
+  ],
+  "submissionMethod": [
+   "electronicSubmission"
+  ],
+  "submissionMethodDetails": "https://www.publiccontractsscotland.gov.uk/",
+  "procurementMethod": "open",
+  "procurementMethodDetails": "Open procedure",
+  "coveredBy": [
+   "GPA"
+  ],
+  "tenderPeriod": {
+   "endDate": "2026-10-20T12:00:00+01:00"
+  },
+  "submissionTerms": {
+   "languages": [
+    "en"
+   ],
+   "bidValidityPeriod": {
+    "durationInDays": 180
+   }
+  },
+  "awardPeriod": {
+   "startDate": "2026-10-20T12:00:00+01:00"
+  },
+  "bidOpening": {
+   "date": "2026-10-20T12:00:00+01:00"
+  },
+  "hasRecurrence": false,
+  "contractTerms": {
+   "hasElectronicOrdering": true,
+   "electronicInvoicingPolicy": "allowed",
+   "hasElectronicPayment": true
+  }
+ },
+ "parties": [
+  {
+   "name": "University of Strathclyde",
+   "id": "GB-FTS-135284",
+   "identifier": {
+    "legalName": "University of Strathclyde"
+   },
+   "address": {
+    "streetAddress": "Learning & Teaching Building, 49 Richmond Street",
+    "locality": "Glasgow",
+    "region": "UKM82",
+    "postalCode": "G1 1XU",
+    "countryName": "United Kingdom"
+   },
+   "contactPoint": {
+    "email": "[redacted]",
+    "url": "https://www.publiccontractsscotland.gov.uk/"
+   },
+   "roles": [
+    "buyer",
+    "centralPurchasingBody"
+   ],
+   "details": {
+    "url": "http://www.strath.ac.uk/",
+    "buyerProfile": "https://www.publiccontractsscotland.gov.uk/search/Search_AuthProfile.aspx?ID=AA00113",
+    "classifications": [
+     {
+      "scheme": "TED_CA_TYPE",
+      "id": "MINISTRY",
+      "description": "Ministry or any other national or federal authority, including their regional or local subdivisions"
+     },
+     {
+      "scheme": "COFOG",
+      "id": "01",
+      "description": "General public services"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Edinburgh Sheriff Court and Justice of the Peace Court",
+   "id": "GB-FTS-1637",
+   "identifier": {
+    "legalName": "Edinburgh Sheriff Court and Justice of the Peace Court"
+   },
+   "address": {
+    "streetAddress": "Sheriff Court House, 27 Chambers Street",
+    "locality": "Edinburgh",
+    "postalCode": "EH1 1LB",
+    "countryName": "United Kingdom"
+   },
+   "contactPoint": {
+    "telephone": "[redacted]",
+    "email": "[redacted]"
+   },
+   "roles": [
+    "reviewBody",
+    "mediationBody",
+    "reviewContactPoint"
+   ],
+   "details": {
+    "url": "https://www.scotcourts.gov.uk/courts-and-tribunals/courts-tribunals-and-office-locations/find-us/edinburgh-sheriff-court-and-justice-of-the-peace-court/"
+   }
+  }
+ ],
+ "buyer": {
+  "id": "GB-FTS-135284",
+  "name": "University of Strathclyde"
+ },
+ "links": [
+  {
+   "rel": "canonical",
+   "href": "https://api.publiccontractsscotland.gov.uk/v1/Notice?id=ocds-r6ebe6-0000842316"
+  }
+ ],
+ "language": "en"
+}

@@ -1,0 +1,108 @@
+{
+  "uri": "SYNTHETIC: invented by BidDue for tests; not a recorded response",
+  "version": "1.1",
+  "publishedDate": "2026-10-13T09:00:00Z",
+  "publisher": {
+    "name": "SYNTHETIC test publisher"
+  },
+  "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-5b0e2f9a-3c41-4d7e-9a2b-1f6c8d0e4a11",
+      "id": "5b0e2f9a-3c41-4d7e-9a2b-1f6c8d0e4a11-2",
+      "date": "2026-10-14T08:20:00+01:00",
+      "tag": [
+        "tenderAmendment"
+      ],
+      "buyer": {
+        "name": "Riverside District Council (SYNTHETIC)"
+      },
+      "parties": [
+        {
+          "id": "SYN-BUYER-RIV",
+          "name": "Riverside District Council (SYNTHETIC)",
+          "roles": [
+            "buyer"
+          ],
+          "address": {
+            "region": "South West",
+            "countryName": "England"
+          }
+        }
+      ],
+      "tender": {
+        "id": "5b0e2f9a-3c41-4d7e-9a2b-1f6c8d0e4a11",
+        "title": "Fire risk assessments for council housing (SYNTHETIC)",
+        "description": "Fire risk assessments and compliance inspections across 120 council blocks. Deadline extended.",
+        "status": "active",
+        "value": {
+          "amount": 85000,
+          "currency": "GBP"
+        },
+        "classification": {
+          "scheme": "CPV",
+          "id": "71317100"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "region": "South West"
+              }
+            ]
+          }
+        ],
+        "tenderPeriod": {
+          "endDate": "2026-11-13T12:00:00+00:00"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        }
+      }
+    },
+    {
+      "ocid": "ocds-b5fd17-1a3b5c7d-9e0f-4a1b-a2c3-d4e5f6a7b844",
+      "id": "1a3b5c7d-9e0f-4a1b-a2c3-d4e5f6a7b844-1",
+      "date": "2026-10-14T09:10:00+01:00",
+      "tag": [
+        "tender"
+      ],
+      "buyer": {
+        "name": "Eastbrook Housing (SYNTHETIC)"
+      },
+      "parties": [
+        {
+          "id": "SYN-BUYER-EAS",
+          "name": "Eastbrook Housing (SYNTHETIC)",
+          "roles": [
+            "buyer"
+          ],
+          "address": {
+            "region": "East of England",
+            "countryName": "England"
+          }
+        }
+      ],
+      "tender": {
+        "id": "1a3b5c7d-9e0f-4a1b-a2c3-d4e5f6a7b844",
+        "title": "Electrical installation condition reports (SYNTHETIC)",
+        "description": "Fixed wire testing and EICRs for 400 homes.",
+        "status": "active",
+        "value": {
+          "amount": 60000,
+          "currency": "GBP"
+        },
+        "classification": {
+          "scheme": "CPV",
+          "id": "71314100"
+        },
+        "tenderPeriod": {
+          "endDate": "2026-11-20T17:00:00"
+        }
+      }
+    }
+  ],
+  "links": {}
+}

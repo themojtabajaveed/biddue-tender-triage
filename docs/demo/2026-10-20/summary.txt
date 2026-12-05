@@ -1,0 +1,38 @@
+========================================================================
+ BidDue replay: SYNTHETIC / SAMPLE DATA ONLY (no client data)
+========================================================================
+ Rules: Example GovCon IT services (synthetic buyer) v1 (fab36f01f19a)
+ Mapping: T1, T2 = bid, others = no_bid (fixed before the run)
+ Data: 2 recorded UK pages + synthetic UK pages + 9 synthetic US alert
+   emails
+ Labels: 10 items scored (5 tune, 5 held out); 1 label not found
+------------------------------------------------------------------------
+ What happened
+   6 of 10 notices stopped by a hard rule (no AI call)
+   1 held back from the AI: instruction-like wording in the notice
+   3 notices answered by the AI, each with a quote checked by code
+   AI gemini-3.5-flash-lite: 9 calls sent by this replay, 0 failed, 0
+     unusable, 0 reused from cache
+   AI rule results: 4 hit, 2 miss, 0 unsupported, 14 skipped, 0 unknown
+------------------------------------------------------------------------
+ Headline: held-out items
+   Agreement with past picks   3/5 = 60%
+   95% range                   23% to 88%
+   Always saying 'no_bid'      60%
+   Cohen's kappa               0.17
+   Buyer bid:    rules bid 1, rules no_bid 1
+   Buyer no_bid: rules bid 1, rules no_bid 2
+   (tuning items, expect better: 5/5 = 100%)
+------------------------------------------------------------------------
+ Same notice scored 3x
+   Same tier every time        10/10 items
+   Same AI answer every time   6/6 notice-question pairs
+------------------------------------------------------------------------
+ Reading it
+   - Small sample: 5 items. One item moves agreement by 20 points; the
+     95% range above is the honest figure.
+   - No better than always saying 'no_bid'.
+   - This is replay agreement with past human picks, not accuracy.
+   - Synthetic labels and sample notices: it shows the method, not
+     results.
+========================================================================

@@ -1,0 +1,14 @@
+# SYNTHETIC labels invented to exercise the replay harness. They are NOT a client's picks.
+# The client's real 20 past opportunities and their bid / no-bid decisions replace this file.
+source_ref,decision,split,decided_at,note
+W912DY26R0012,bid,tune,2026-10-20T12:00:00+00:00,
+70Z02326QH0001,no_bid,tune,2026-10-20T12:00:00+00:00,
+ocds-h6vhtk-SYN001,no_bid,tune,,
+ocds-h6vhtk-SYN002,no_bid,tune,,
+ocds-h6vhtk-078b5a,no_bid,tune,,
+36C10B26Q0101,bid,holdout,2026-10-20T12:00:00+00:00,
+RFQ1789012,no_bid,holdout,2026-10-20T12:00:00+00:00,team was at capacity that week
+FP-B4CC93EA46AA4E7A,bid,holdout,2026-10-20T12:00:00+00:00,known buyer; bid despite the gaps
+ocds-h6vhtk-SYN004,no_bid,holdout,,
+ocds-h6vhtk-SYN005,no_bid,holdout,,
+NOT-IN-STORE-0001,bid,holdout,,

@@ -1,0 +1,460 @@
+{
+    "uri": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages?limit=5&stages=tender&updatedFrom=2026-10-19T09:00:00&updatedTo=2026-10-20T09:00:00",
+    "version": "1.1",
+    "extensions": [
+        "https://standard.open-contracting.org/profiles/eu/latest/en/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_amendment_rationale_classifications_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_budget_breakdown_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_contract_completion_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_documentation_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_pagination_extension/master/extension.json",
+        "https://raw.githubusercontent.com/open-contracting-extensions/ocds_suitability_extension/master/extension.json",
+        "https://raw.githubusercontent.com/portaledcahn/ocds_Links_extension/main/extension.json",
+        "https://raw.githubusercontent.com/cabinetoffice/ocds_uk_extension/main/extension.json"
+    ],
+    "publishedDate": "2026-10-19T11:45:09+01:00",
+    "publisher": {
+        "name": "Cabinet Office",
+        "scheme": "GB-GOR",
+        "uid": "D2",
+        "uri": "https://www.gov.uk/government/organisations/cabinet-office"
+    },
+    "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "publicationPolicy": "https://www.gov.uk/government/publications/open-contracting",
+    "releases": [
+        {
+            "ocid": "ocds-h6vhtk-078a97",
+            "id": "098407-2026",
+            "date": "2026-10-19T11:45:09+01:00",
+            "tag": [
+                "planning",
+                "tender"
+            ],
+            "initiationType": "tender",
+            "tender": {
+                "id": "OAKFD202610",
+                "legalBasis": {
+                    "id": "32014L0024",
+                    "scheme": "CELEX"
+                },
+                "title": "Oakham Town Centre Flower Displays",
+                "status": "active",
+                "classification": {
+                    "scheme": "CPV",
+                    "id": "77300000",
+                    "description": "Horticultural services"
+                },
+                "mainProcurementCategory": "services",
+                "description": "Oakham Town Council is seeking expressions of interest from qualified organisations to provide and maintain floral displays within Oakham Town Centre.",
+                "lots": [
+                    {
+                        "id": "1",
+                        "description": "The purpose of this EOI is to identify and pre-qualify candidate(s) who possess the expertise required to design, supply, install and maintain floral displays at multiple locations in and around Oakham Town Centre.",
+                        "status": "active"
+                    }
+                ],
+                "items": [
+                    {
+                        "id": "1",
+                        "deliveryAddresses": [
+                            {
+                                "region": "UKC"
+                            },
+                            {
+                                "region": "UKD"
+                            },
+                            {
+                                "region": "UKE"
+                            },
+                            {
+                                "region": "UKF"
+                            },
+                            {
+                                "region": "UKG"
+                            },
+                            {
+                                "region": "UKH"
+                            },
+                            {
+                                "region": "UKI"
+                            },
+                            {
+                                "region": "UKJ"
+                            },
+                            {
+                                "region": "UKK"
+                            }
+                        ],
+                        "relatedLot": "1"
+                    }
+                ],
+                "participationFees": [
+                    {
+                        "id": "1",
+                        "type": [
+                            "document"
+                        ]
+                    }
+                ],
+                "submissionMethod": [
+                    "written"
+                ],
+                "procurementMethod": "selective",
+                "procurementMethodDetails": "Competitive procedure with negotiation",
+                "coveredBy": [
+                    "GPA"
+                ],
+                "tenderPeriod": {
+                    "endDate": "2026-10-27"
+                },
+                "submissionTerms": {
+                    "languages": [
+                        "en"
+                    ]
+                }
+            },
+            "parties": [
+                {
+                    "name": "Oakham Town Council",
+                    "id": "GB-FTS-187674",
+                    "identifier": {
+                        "legalName": "Oakham Town Council",
+                        "noIdentifierRationale": "notOnAnyRegister"
+                    },
+                    "address": {
+                        "streetAddress": "ROL House, Long Row",
+                        "locality": "Oakham",
+                        "region": "UKF22",
+                        "postalCode": "LE156LN",
+                        "countryName": "United Kingdom"
+                    },
+                    "contactPoint": {
+                        "name": "[redacted]",
+                        "telephone": "[redacted]",
+                        "email": "[redacted]",
+                        "url": "https://oakhamtowncouncil.gov.uk/tenders/"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "http://www.oakhamtowncouncil.gov.uk",
+                        "classifications": [
+                            {
+                                "scheme": "TED_CA_TYPE",
+                                "id": "REGIONAL_AUTHORITY",
+                                "description": "Regional or local authority"
+                            },
+                            {
+                                "scheme": "COFOG",
+                                "id": "01",
+                                "description": "General public services"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "The High Court of Justice of England and Wales",
+                    "id": "GB-FTS-163846",
+                    "identifier": {
+                        "legalName": "The High Court of Justice of England and Wales"
+                    },
+                    "address": {
+                        "locality": "London",
+                        "countryName": "United Kingdom"
+                    },
+                    "roles": [
+                        "reviewBody"
+                    ]
+                }
+            ],
+            "buyer": {
+                "id": "GB-FTS-187674",
+                "name": "Oakham Town Council"
+            },
+            "language": "en"
+        },
+        {
+            "ocid": "ocds-h6vhtk-078a66",
+            "id": "098313-2026",
+            "date": "2026-10-19T10:02:25+01:00",
+            "tag": [
+                "planning",
+                "tender"
+            ],
+            "description": "once the expression of interest closes then the specification will be published with the tender. Any questions please put via the portal and not to an individual person",
+            "initiationType": "tender",
+            "tender": {
+                "id": "c484361",
+                "legalBasis": {
+                    "id": "32014L0024",
+                    "scheme": "CELEX"
+                },
+                "title": "Gas Boiler Services",
+                "status": "active",
+                "classification": {
+                    "scheme": "CPV",
+                    "id": "50531100",
+                    "description": "Repair and maintenance services of boilers"
+                },
+                "mainProcurementCategory": "services",
+                "description": "scheduled gas boiler services",
+                "lots": [
+                    {
+                        "id": "1",
+                        "description": "Expression of Interest, once this closes then the specification will be published with the tender documents",
+                        "awardCriteria": {
+                            "criteria": [
+                                {
+                                    "type": "price"
+                                }
+                            ]
+                        },
+                        "contractPeriod": {
+                            "startDate": "2027-04-01T00:00:00+01:00",
+                            "endDate": "2030-03-31T23:59:59+01:00"
+                        },
+                        "status": "active"
+                    }
+                ],
+                "items": [
+                    {
+                        "id": "1",
+                        "deliveryAddresses": [
+                            {
+                                "region": "UKJ45"
+                            }
+                        ],
+                        "deliveryLocation": {
+                            "description": "Maidstone Hospital"
+                        },
+                        "relatedLot": "1"
+                    }
+                ],
+                "submissionMethod": [
+                    "electronicSubmission",
+                    "written"
+                ],
+                "submissionMethodDetails": "https://atamis-1928.my.site.com/s/Welcome",
+                "communication": {
+                    "atypicalToolUrl": "https://atamis-1928.my.site.com/s/Welcome"
+                },
+                "procurementMethod": "selective",
+                "procurementMethodDetails": "Competitive procedure with negotiation",
+                "tenderPeriod": {
+                    "endDate": "2026-11-16T12:00:00Z"
+                },
+                "submissionTerms": {
+                    "languages": [
+                        "en"
+                    ]
+                }
+            },
+            "parties": [
+                {
+                    "name": "Maidstone and Tunbridge Wells NHS Trust",
+                    "id": "GB-FTS-68135",
+                    "identifier": {
+                        "legalName": "Maidstone and Tunbridge Wells NHS Trust"
+                    },
+                    "address": {
+                        "streetAddress": "Hermitage Lane, Kent",
+                        "locality": "Maidstone",
+                        "region": "UKI41",
+                        "postalCode": "ME16 9QQ",
+                        "countryName": "United Kingdom"
+                    },
+                    "contactPoint": {
+                        "name": "[redacted]",
+                        "email": "[redacted]",
+                        "url": "https://atamis-1928.my.site.com/s/Welcome"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "https://www.mtw.nhs.uk/",
+                        "buyerProfile": "https://www.mtw.nhs.uk/",
+                        "classifications": [
+                            {
+                                "scheme": "TED_CA_TYPE",
+                                "id": "BODY_PUBLIC",
+                                "description": "Body governed by public law"
+                            },
+                            {
+                                "scheme": "COFOG",
+                                "id": "07",
+                                "description": "Health"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "Kent and Medway Mental Health NHS Trust",
+                    "id": "GB-FTS-177918",
+                    "identifier": {
+                        "legalName": "Kent and Medway Mental Health NHS Trust"
+                    },
+                    "address": {
+                        "streetAddress": "Priority House, Hermitage Lane",
+                        "locality": "Maidstone",
+                        "postalCode": "ME16 9PH",
+                        "countryName": "United Kingdom"
+                    },
+                    "roles": [
+                        "reviewBody"
+                    ],
+                    "details": {
+                        "url": "https://www.kentmedwaymentalhealth.nhs.uk/"
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-FTS-68135",
+                "name": "Maidstone and Tunbridge Wells NHS Trust"
+            },
+            "language": "en"
+        },
+        {
+            "ocid": "ocds-h6vhtk-078a52",
+            "id": "098285-2026",
+            "date": "2026-10-19T09:23:20+01:00",
+            "tag": [
+                "planning",
+                "tender"
+            ],
+            "description": "After the expression of interest closes then the specification / description of works will be published with the tender documents",
+            "initiationType": "tender",
+            "tender": {
+                "id": "c484333",
+                "legalBasis": {
+                    "id": "32014L0024",
+                    "scheme": "CELEX"
+                },
+                "title": "Boiler chemical and Softener Services",
+                "status": "active",
+                "classification": {
+                    "scheme": "CPV",
+                    "id": "45232430",
+                    "description": "Water-treatment work"
+                },
+                "mainProcurementCategory": "works",
+                "description": "bpoler chemical, softener service, boiler service, plant softener",
+                "lots": [
+                    {
+                        "id": "1",
+                        "description": "After the expression of interest has closed then the specification will be published with the tender documents",
+                        "awardCriteria": {
+                            "criteria": [
+                                {
+                                    "type": "price"
+                                }
+                            ]
+                        },
+                        "contractPeriod": {
+                            "startDate": "2027-04-01T00:00:00+01:00",
+                            "endDate": "2030-03-31T23:59:59+01:00"
+                        },
+                        "status": "active"
+                    }
+                ],
+                "items": [
+                    {
+                        "id": "1",
+                        "deliveryAddresses": [
+                            {
+                                "region": "UKJ45"
+                            }
+                        ],
+                        "deliveryLocation": {
+                            "description": "Maidstone Hospital and Tunbridge Wells Hospital"
+                        },
+                        "relatedLot": "1"
+                    }
+                ],
+                "submissionMethod": [
+                    "electronicSubmission",
+                    "written"
+                ],
+                "submissionMethodDetails": "https://atamis-1928.my.site.com/s/Welcome",
+                "communication": {
+                    "atypicalToolUrl": "https://atamis-1928.my.site.com/s/Welcome"
+                },
+                "procurementMethod": "selective",
+                "procurementMethodDetails": "Competitive procedure with negotiation",
+                "tenderPeriod": {
+                    "endDate": "2026-11-16T12:00:00Z"
+                },
+                "submissionTerms": {
+                    "languages": [
+                        "en"
+                    ]
+                }
+            },
+            "parties": [
+                {
+                    "name": "Maidstone and Tunbridge Wells NHS Trust",
+                    "id": "GB-FTS-68135",
+                    "identifier": {
+                        "legalName": "Maidstone and Tunbridge Wells NHS Trust"
+                    },
+                    "address": {
+                        "streetAddress": "Hermitage Lane, Kent",
+                        "locality": "Maidstone",
+                        "region": "UKI41",
+                        "postalCode": "ME16 9QQ",
+                        "countryName": "United Kingdom"
+                    },
+                    "contactPoint": {
+                        "name": "[redacted]",
+                        "email": "[redacted]",
+                        "url": "https://atamis-1928.my.site.com/s/Welcome"
+                    },
+                    "roles": [
+                        "buyer"
+                    ],
+                    "details": {
+                        "url": "https://www.mtw.nhs.uk/",
+                        "buyerProfile": "https://www.mtw.nhs.uk/",
+                        "classifications": [
+                            {
+                                "scheme": "TED_CA_TYPE",
+                                "id": "BODY_PUBLIC",
+                                "description": "Body governed by public law"
+                            },
+                            {
+                                "scheme": "COFOG",
+                                "id": "07",
+                                "description": "Health"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "name": "Kent and Medway Clinical Commissioning Group",
+                    "id": "GB-FTS-34589",
+                    "identifier": {
+                        "legalName": "Kent and Medway Clinical Commissioning Group"
+                    },
+                    "address": {
+                        "streetAddress": "Unit A, Compass Centre North, Pembroke",
+                        "locality": "Chatham",
+                        "postalCode": "ME4 4YH",
+                        "countryName": "United Kingdom"
+                    },
+                    "roles": [
+                        "reviewBody"
+                    ],
+                    "details": {
+                        "url": "https://www.kentandmedwayccg.nhs.uk"
+                    }
+                }
+            ],
+            "buyer": {
+                "id": "GB-FTS-68135",
+                "name": "Maidstone and Tunbridge Wells NHS Trust"
+            },
+            "language": "en"
+        }
+    ]
+}

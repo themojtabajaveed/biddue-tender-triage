@@ -1,0 +1,23 @@
+From: GovTribe Alerts <alerts@govtribe.example>
+To: bids@client.example
+Subject: Updates to 1 opportunity you follow
+Date: Tue, 20 Oct 2026 06:05:00 -0400
+Message-ID: <03@fixtures.biddue.example>
+X-BidDue-Synthetic:
+ SYNTHETIC test data; alert format is a GUESS, not a real email
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><head><style>.opportunity{border:1px solid #ccc}</style></head><body><h=
+2>New opportunities for you</h2><p>Your saved search <b>IT Services</b> found=
+ new opportunities.</p><div class=3D"opportunity"><h3><a href=3D"https://govt=
+ribe.example/opportunity/w912dy26r0012">Cloud Migration Support Services</a><=
+/h3><table><tr><td>Solicitation #</td><td>W912DY-26-R-0012</td></tr><tr><td>A=
+gency</td><td>Department of the Army &gt; USACE Huntsville</td></tr><tr><td>N=
+otice Type</td><td>Solicitation (Amendment 0002)</td></tr><tr><td>NAICS</td><=
+td>541512 - Computer Systems Design Services</td></tr><tr><td>PSC</td><td>DA0=
+1</td></tr><tr><td>Set-Aside</td><td>Total Small Business</td></tr><tr><td>Du=
+e Date</td><td>Nov 23, 2026 2:00 PM EST</td></tr><tr><td>Summary</td><td>Migr=
+ation of 3,000 users to a FedRAMP High cloud environment.</td></tr></table></=
+div><hr><p>Manage alerts | Unsubscribe</p></body></html>

@@ -1,0 +1,148 @@
+{
+  "uri": "SYNTHETIC: invented by BidDue for tests; not a recorded response",
+  "version": "1.1",
+  "publishedDate": "2026-10-13T09:00:00Z",
+  "publisher": {
+    "name": "SYNTHETIC test publisher"
+  },
+  "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "releases": [
+    {
+      "ocid": "ocds-b5fd17-5b0e2f9a-3c41-4d7e-9a2b-1f6c8d0e4a11",
+      "id": "5b0e2f9a-3c41-4d7e-9a2b-1f6c8d0e4a11-1",
+      "date": "2026-10-13T10:15:00+01:00",
+      "tag": [
+        "tender"
+      ],
+      "initiationType": "tender",
+      "buyer": {
+        "name": "Riverside District Council (SYNTHETIC)"
+      },
+      "parties": [
+        {
+          "id": "SYN-BUYER-RIV",
+          "name": "Riverside District Council (SYNTHETIC)",
+          "roles": [
+            "buyer"
+          ],
+          "address": {
+            "region": "South West",
+            "countryName": "England"
+          }
+        }
+      ],
+      "tender": {
+        "id": "5b0e2f9a-3c41-4d7e-9a2b-1f6c8d0e4a11",
+        "title": "Fire risk assessments for council housing (SYNTHETIC)",
+        "description": "Fire risk assessments and compliance inspections across 120 council blocks.",
+        "status": "active",
+        "value": {
+          "amount": 85000,
+          "currency": "GBP"
+        },
+        "classification": {
+          "scheme": "CPV",
+          "id": "71317100"
+        },
+        "items": [
+          {
+            "id": "1",
+            "deliveryAddresses": [
+              {
+                "region": "South West"
+              }
+            ]
+          }
+        ],
+        "tenderPeriod": {
+          "endDate": "2026-11-06T12:00:00+00:00"
+        },
+        "suitability": {
+          "sme": true,
+          "vcse": false
+        }
+      }
+    },
+    {
+      "ocid": "ocds-b5fd17-7c1d3e5f-8a92-4b0c-b1d2-3e4f5a6b7c22",
+      "id": "7c1d3e5f-8a92-4b0c-b1d2-3e4f5a6b7c22-1",
+      "date": "2026-10-13T11:00:00+01:00",
+      "tag": [
+        "tender"
+      ],
+      "buyer": {
+        "name": "Northfield Academy Trust (SYNTHETIC)"
+      },
+      "parties": [
+        {
+          "id": "SYN-BUYER-NOR",
+          "name": "Northfield Academy Trust (SYNTHETIC)",
+          "roles": [
+            "buyer"
+          ],
+          "address": {
+            "region": "North East",
+            "countryName": "England"
+          }
+        }
+      ],
+      "tender": {
+        "id": "7c1d3e5f-8a92-4b0c-b1d2-3e4f5a6b7c22",
+        "title": "Grounds maintenance for three schools (SYNTHETIC)",
+        "description": "Grass cutting and hedge maintenance at three academy sites.",
+        "status": "active",
+        "value": {
+          "amountGross": 36000,
+          "currency": "GBP"
+        },
+        "classification": {
+          "scheme": "CPV",
+          "id": "77314000"
+        },
+        "tenderPeriod": {
+          "endDate": "2026-11-02"
+        }
+      }
+    },
+    {
+      "ocid": "ocds-b5fd17-9e2f4a6b-0c13-4d5e-8f60-7a8b9c0d1e33",
+      "id": "9e2f4a6b-0c13-4d5e-8f60-7a8b9c0d1e33-2",
+      "date": "2026-10-13T12:30:00+01:00",
+      "tag": [
+        "award"
+      ],
+      "buyer": {
+        "name": "Riverside District Council (SYNTHETIC)"
+      },
+      "tender": {
+        "id": "9e2f4a6b-0c13-4d5e-8f60-7a8b9c0d1e33",
+        "title": "Lift servicing (SYNTHETIC)",
+        "status": "complete",
+        "procurementMethod": "open"
+      },
+      "awards": [
+        {
+          "id": "1",
+          "status": "active",
+          "value": {
+            "amount": 20000,
+            "currency": "GBP"
+          }
+        }
+      ]
+    },
+    {
+      "id": "no-ocid-1",
+      "date": "2026-10-13T13:00:00+01:00",
+      "tag": [
+        "tender"
+      ],
+      "tender": {
+        "title": "A release with no OCID (SYNTHETIC)"
+      }
+    }
+  ],
+  "links": {
+    "next": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?cursor=SYNTHETIC-2"
+  }
+}

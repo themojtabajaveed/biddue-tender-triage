@@ -1,0 +1,30 @@
+# INVENTED bid / no-bid picks for the fictional firm in
+# config/rules/example_uk_building_services.yaml, written against REAL Find a Tender notices from
+# tests/fixtures/uk_fts/sample_uk_20261013. No real firm made these decisions. They exist to show
+# the method: key picks by any notice number, link or OCID, then replay the rules on past notices.
+# `biddue lookup --labels` turns this file into labels keyed by OCID.
+ref,decision,split,decided_at,note
+096730-2026,bid,tune,2026-10-14T09:00:00+00:00,fire risk assessments: core work
+096623-2026,bid,holdout,2026-10-14T09:00:00+00:00,fire alarm servicing
+096602-2026,bid,tune,2026-10-14T09:00:00+00:00,
+https://www.find-tender.service.gov.uk/Notice/096691-2026,bid,holdout,2026-10-14T09:00:00+00:00,
+96598/2026,bid,tune,2026-10-14T09:00:00+00:00,HVAC and building services for a housing provider
+ocds-h6vhtk-06f71c,bid,holdout,2026-10-14T09:00:00+00:00,PAT and fixed wire testing is our trade
+096594-2026,bid,holdout,2026-10-14T09:00:00+00:00,bid for one regional lot of a large framework
+096721-2026,no_bid,tune,2026-10-14T09:00:00+00:00,main contractor work; fire protection is a small part
+096551-2026,no_bid,holdout,2026-10-14T09:00:00+00:00,
+096538-2026,no_bid,tune,2026-10-14T09:00:00+00:00,
+096740-2026,no_bid,holdout,2026-10-14T09:00:00+00:00,
+096500-2026,no_bid,tune,2026-10-14T09:00:00+00:00,
+096495-2026,no_bid,holdout,2026-10-14T09:00:00+00:00,
+096570-2026,no_bid,tune,2026-10-14T09:00:00+00:00,
+096718-2026,no_bid,holdout,2026-10-14T09:00:00+00:00,
+096644-2026,no_bid,tune,2026-10-14T09:00:00+00:00,
+096690-2026,no_bid,holdout,2026-10-14T09:00:00+00:00,
+096734-2026,no_bid,tune,2026-10-14T09:00:00+00:00,
+096754-2026,no_bid,holdout,2026-10-14T09:00:00+00:00,
+096552-2026,no_bid,tune,2026-10-14T09:00:00+00:00,supply of goods; we install but do not supply
+096651-2026,no_bid,holdout,2026-10-14T09:00:00+00:00,
+096546-2026,no_bid,tune,2026-10-14T09:00:00+00:00,
+096779-2026,no_bid,holdout,,a direct award notice: nothing to bid on
+096769-2026,bid,tune,,an award notice whose tender is not in the sample

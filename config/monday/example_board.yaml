@@ -1,0 +1,14 @@
+# EXAMPLE Monday.com board mapping. Every id below is a PLACEHOLDER: replace with the client's
+# real board, group and column ids (Monday board > column menu > "Column ID").
+board_id: "1234567890"
+group_id: new_group      # optional; omit to use the board's default group
+push_tiers: [T1, T2]     # which tiers become items
+columns:                 # BidDue field: Monday column id and type
+  tier:         {id: status,     type: status}     # status labels must exist: T1, T2
+  score:        {id: numbers,    type: numbers}
+  deadline:     {id: date4,      type: date}       # sent in UTC
+  solicitation: {id: text,       type: text}
+  buyer:        {id: text0,      type: text}
+  link:         {id: link,       type: link}
+  reasons:      {id: long_text,  type: long_text}
+  source:       {id: text1,      type: text}

@@ -1,0 +1,93 @@
+{
+ "ocid": "ocds-h6vhtk-06f476",
+ "id": "098689-2026",
+ "date": "2026-10-19T17:22:23+01:00",
+ "tag": [
+  "tenderUpdate"
+ ],
+ "initiationType": "tender",
+ "tender": {
+  "id": "ocds-h6vhtk-06f476",
+  "legalBasis": {
+   "id": "32014L0024",
+   "scheme": "CELEX"
+  },
+  "title": "CivTech 12.1 - How can digital technologies assist people living with substance use issues (and their families/friends) to easily connect with trusted help and substance use support when services are unavailable?",
+  "classification": {
+   "scheme": "CPV",
+   "id": "73000000",
+   "description": "Research and development services and related consultancy services"
+  },
+  "mainProcurementCategory": "services",
+  "description": "Scotland has the highest drug and alcohol related death rates in the UK and Europe.\nPeople with substance use issues (PWSUI) often need help outside normal 'office' hours or from a distance from offices, and support is not uniformly available throughout Scotland. The support landscape in Scotland is fragmented, hard to navigate, and varies by locality.\nWhen support isn’t readily available (or isn’t trusted), people and their families and friends often default to emergency services or remain unsupported. As a result, those who use substances often experience avoidable crisis escalation, or remain in extremely difficult situations, and support services miss opportunities for early, harm-reducing interventions.\nThe Preventing Harm, Promoting Recovery: Scotland’s Alcohol & Drugs Strategic Plan 2026 – 2035 specifically addresses the crucial need to tackle early intervention and widen an individual’s ‘circle of support’. This ‘circle of support’ is at the heart of this Challenge, and a successful solution would enable people to access the right support sooner, regardless of locality. It should harness the power of existing trusted services, family and community to reduce avoidable demand on emergency and NHS services – and if possible, create a ‘feedback loop’ of learning, intelligence and insight so that the overall issue can be tackled in a continually improving manner.",
+  "amendments": [
+   {
+    "id": "1",
+    "unstructuredChanges": [
+     {
+      "oldValue": {
+       "date": "2026-10-20T12:00:00+01:00"
+      },
+      "newValue": {
+       "date": "2026-10-23T12:00:00+01:00"
+      },
+      "where": {
+       "section": "IV.2.2",
+       "label": "Time limit"
+      }
+     },
+     {
+      "oldValue": {
+       "date": "2026-10-20T12:00:00+01:00"
+      },
+      "newValue": {
+       "date": "2026-10-23T12:00:00+01:00"
+      },
+      "where": {
+       "section": "IV.2.7",
+       "label": "Conditions for opening of tenders"
+      }
+     }
+    ],
+    "description": "Deadline for responses extended due to PCS website outage preventing access."
+   }
+  ]
+ },
+ "parties": [
+  {
+   "name": "University of Strathclyde",
+   "id": "GB-FTS-135284",
+   "identifier": {
+    "legalName": "University of Strathclyde"
+   },
+   "address": {
+    "streetAddress": "Learning & Teaching Building, 49 Richmond Street",
+    "locality": "Glasgow",
+    "region": "UKM82",
+    "postalCode": "G1 1XU",
+    "countryName": "United Kingdom"
+   },
+   "contactPoint": {
+    "email": "[redacted]"
+   },
+   "roles": [
+    "buyer"
+   ],
+   "details": {
+    "url": "http://www.strath.ac.uk/",
+    "buyerProfile": "https://www.publiccontractsscotland.gov.uk/search/Search_AuthProfile.aspx?ID=AA00113"
+   }
+  }
+ ],
+ "buyer": {
+  "id": "GB-FTS-135284",
+  "name": "University of Strathclyde"
+ },
+ "links": [
+  {
+   "rel": "canonical",
+   "href": "https://api.publiccontractsscotland.gov.uk/v1/Notice?id=ocds-r6ebe6-0000842316"
+  }
+ ],
+ "language": "en"
+}

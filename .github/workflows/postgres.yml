@@ -1,0 +1,51 @@
+# Optional: the Postgres store tests on their own, against a throwaway Postgres 16, failing if
+# any of them is skipped. The tests job runs them too, but a test that cannot reach a database
+# skips quietly, so a lost BIDDUE_TEST_PG_DSN would leave that job green with 7 tests unrun.
+# This job turns that into a red check. Not a required check unless the owner makes it one.
+# No secrets: the database is a service container with no password that exists only for the
+# length of the job. About 1 minute of runner time per run.
+name: postgres
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: postgres-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  postgres:
+    name: Postgres store tests (optional, none may skip)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e ".[dev,postgres]"
+      - name: Postgres tests, failing if any is skipped
+        shell: bash
+        env:
+          BIDDUE_TEST_PG_DSN: postgresql://postgres@localhost:5432/postgres
+        # -k postgres picks the [postgres] case of each test that runs on both stores.
+        run: |
+          python -m pytest -q -rs -k postgres | tee pg-tests.txt
+          if grep -q "skipped" pg-tests.txt; then
+            echo "::error::a Postgres test was skipped; is the database up and BIDDUE_TEST_PG_DSN set?"
+            exit 1
+          fi
+          grep -Eq "^[0-9]+ passed" pg-tests.txt
