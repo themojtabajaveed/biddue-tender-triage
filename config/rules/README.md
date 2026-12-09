@@ -61,10 +61,21 @@ that fires overrides the tier but the score is still computed and shown.
 | `none_of: [..]` | none of the values equals any of these |
 | `any_prefix: [..]` | a value starts with one of these (codes: `"5415"` matches `541512`) |
 | `none_prefix: [..]` | no value starts with any of these |
-| `contains_any: [..]` | the text contains one of these, ignoring case |
-| `contains_none: [..]` | the text contains none of these, ignoring case |
+| `contains_any: [..]` | the text contains one of these as a whole word or phrase, ignoring case |
+| `contains_none: [..]` | the text contains none of these as a whole word or phrase, ignoring case |
 | `min: n` / `max: n` | number at least / at most n (both inclusive; may be used together) |
 | `missing: true/false` | the field is (not) missing; the only test that never reports unknown |
+
+**Text matching** (`contains_any`, `contains_none`): whole words, not raw substrings. A term
+matches only where no letter or digit sits just before or just after it, so `roof` does not
+match `proof` or `waterproofing`, and `fire` does not match `ceasefire` or `firewall`. Spaces,
+punctuation, hyphens and underscores are boundaries: `fire` matches `fire-fighting`. One plural
+rule, and no other: a trailing `s` or `es` also matches (`survey` matches `surveys`, `fire`
+matches `fires`). No `-ing`, `-ed`, `-ors` or `y`/`ies`: `roof` does not match `roofing`,
+`survey` does not match `surveyors`, `study` does not match `studies`, so list each form you
+mean. A phrase (`new build`) matches its words in order with any whitespace between them; the
+plural applies to its last word. Terms are taken literally: no stemming, no fuzzy matching, no
+patterns. The quote shown as evidence is the same match the test made.
 
 **Fields**: `source`, `country`, `origin`, `notice_type`, `status`, `title`, `description`,
 `text` (title + description), `buyer_name`, `currency`, `regions`, `eligibility`,

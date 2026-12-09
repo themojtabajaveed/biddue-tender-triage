@@ -13,6 +13,7 @@ missing; it is never silently treated as a miss.
 from __future__ import annotations
 
 import hashlib
+import re
 from dataclasses import asdict, dataclass, field
 from datetime import datetime
 from pathlib import Path
@@ -445,13 +446,33 @@ def _quote(when: dict[str, Any], opp: Opportunity, now: datetime) -> str:
         value = FIELDS[part["field"]](opp, now)
         text = " ".join(str(v) for v in value) if isinstance(value, list) else str(value or "")
         text = " ".join(text.split())
-        folded = text.lower()
-        hits = [(folded.find(str(w).lower()), str(w)) for w in part["contains_any"]]
-        hits = sorted((i, w) for i, w in hits if i >= 0)
+        hits = [m.span() for w in part["contains_any"] if (m := _find_term(text, w))]
         if hits:
-            start, word = hits[0]
-            return _window(text, start, start + len(word))
+            return _window(text, *min(hits))
     return ""
+
+
+def _find_term(text: str, term: Any) -> re.Match[str] | None:
+    """The first whole-word match of a contains_any / contains_none term in `text`, ignoring case.
+
+    The rule, and the only one: the term must start and end on a word boundary (no letter or
+    digit just before or just after it), so `roof` does not match `proof` and `fire` does not
+    match `ceasefire` or `firewall`. Spaces, punctuation, hyphens and underscores are
+    boundaries: `fire` matches `fire-fighting`, `value` matches the flag `value_missing`.
+    One plural is allowed: a trailing `s` or `es` (`survey` matches `surveys`, `fire` matches
+    `fires`). Nothing else: no `-ing`, `-ed`, `-ors` or `y`/`ies` (`roof` does not match
+    `roofing`; list `roofing` too if you mean it). A phrase (`new build`) matches its words in
+    order with any whitespace between them; the plural applies to its last word. No stemming,
+    fuzzy matching or patterns from the rules file: the term is escaped and taken literally.
+    """
+    words = str(term).split()
+    if not words:
+        return None
+    body = r"\s+".join(re.escape(w) for w in words)
+    return re.search(rf"(?<!{_ALNUM}){body}(?:s|es)?(?!{_ALNUM})", text, re.IGNORECASE)
+
+
+_ALNUM = r"[^\W_]"  # a letter or digit, in any script
 
 
 def _window(text: str, start: int, end: int) -> str:
@@ -510,8 +531,8 @@ def _evaluate(when: dict[str, Any], opp: Opportunity, now: datetime) -> tuple[bo
             hit = any(str(v).upper().startswith(str(p).upper()) for v in values for p in wanted)
             checks.append(hit if op == "any_prefix" else not hit)
         elif op in ("contains_any", "contains_none"):
-            haystack = " ".join(str(v) for v in values).lower()
-            hit = any(str(w).lower() in haystack for w in wanted)
+            haystack = " ".join(str(v) for v in values)
+            hit = any(_find_term(haystack, w) for w in wanted)  # whole words: see _find_term
             checks.append(hit if op == "contains_any" else not hit)
         elif op in NUMBER_OPERATORS:
             if not isinstance(value, int | float):
