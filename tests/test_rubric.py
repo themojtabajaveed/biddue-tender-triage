@@ -227,3 +227,65 @@ def test_non_utf8_ruleset_is_a_ruleset_error(tmp_path):
     path.write_bytes("name: Caf\xe9\n".encode("latin-1"))
     with pytest.raises(RulesetError, match="not UTF-8"):
         load_ruleset(path)
+
+
+# --- contains_any / contains_none match whole words, not substrings ---------------------------
+# Terms from the UK example rules. Rule: no letter or digit just before or after the term; one
+# plural form (a trailing s or es); a phrase's words in order with any whitespace between.
+
+
+def text_outcome(op: str, terms: str, title: str, description: str | None = None) -> str:
+    body = f"rules:\n  - {{id: r, when: {{field: text, {op}: [{terms}]}}, points: 1}}\n"
+    verdict = score(opp(title=title, description=description), parse_ruleset(rules(body)), NOW)
+    return verdict.results[0].outcome
+
+
+@pytest.mark.parametrize(
+    "terms, title, expected",
+    [
+        # substring false positives: the term sits inside a longer word
+        ("roof", "Waterproofing of basement walls", "miss"),
+        ("roof", "Proof of cover required at tender", "miss"),
+        ("fire", "Ceasefire monitoring support", "miss"),
+        ("fire", "Firewall replacement for the data centre", "miss"),
+        ("survey", "Panel of building surveyors", "miss"),  # -ors is not a plural
+        ("roof", "Roofing contractor framework", "miss"),  # nor is -ing
+        # true positives that must still match, whatever the case or punctuation
+        ("roof", "Roof replacement at the depot", "hit"),
+        ("fire", "FIRE alarm servicing", "hit"),
+        ("fire", "Fire-fighting equipment maintenance", "hit"),
+        ("fire", "Annual check (fire).", "hit"),
+        # the one plural rule: a trailing s or es
+        ("survey", "Condition surveys of 40 schools", "hit"),
+        ("fire", "Fires and floods recovery", "hit"),
+        ("risk assessment", "Fire risk assessments - domestic", "hit"),
+        # multi-word phrases: whole words, any whitespace between them
+        ("risk assessment", "Fire risk\n  assessment of flats", "hit"),
+        ("risk assessment", "A brisk assessment of options", "miss"),
+        ("new build", "New build primary school", "hit"),
+        ("new build", "Renew building insurance", "miss"),
+    ],
+)
+def test_contains_any_matches_whole_words(terms, title, expected):
+    assert text_outcome("contains_any", terms, title) == expected
+
+
+@pytest.mark.parametrize(
+    "terms, title, expected",
+    [
+        ("design", "Works at designated sites", "hit"),  # 'design' is not in 'designated'
+        ("design", "Design and build of a pavilion", "miss"),
+        ("survey, study", "Feasibility studies for two sites", "hit"),  # no y/ies rule
+    ],
+)
+def test_contains_none_matches_whole_words(terms, title, expected):
+    assert text_outcome("contains_none", terms, title) == expected
+
+
+def test_quote_points_at_the_whole_word_not_a_substring():
+    filler = "The supplier must hold public liability insurance for the full contract term. " * 2
+    title = "Proof of cover is required. " + filler + "Works include roof repairs to block C."
+    body = "rules:\n  - {id: r, when: {field: title, contains_any: [roof]}, points: 1}\n"
+    result = score(opp(title=title), parse_ruleset(rules(body)), NOW).results[0]
+    assert result.outcome == "hit"
+    assert "roof repairs" in result.evidence and "Proof" not in result.evidence
