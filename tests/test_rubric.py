@@ -231,7 +231,8 @@ def test_non_utf8_ruleset_is_a_ruleset_error(tmp_path):
 
 # --- contains_any / contains_none match whole words, not substrings ---------------------------
 # Terms from the UK example rules. Rule: no letter or digit just before or after the term; one
-# plural form (a trailing s or es); a phrase's words in order with any whitespace between.
+# plural (a trailing s or es, or ies after a consonant + y); a phrase's words in order. Phrase
+# separators, dashes and apostrophes: tests/test_text_match.py.
 
 
 def text_outcome(op: str, terms: str, title: str, description: str | None = None) -> str:
@@ -275,7 +276,8 @@ def test_contains_any_matches_whole_words(terms, title, expected):
     [
         ("design", "Works at designated sites", "hit"),  # 'design' is not in 'designated'
         ("design", "Design and build of a pavilion", "miss"),
-        ("survey, study", "Feasibility studies for two sites", "hit"),  # no y/ies rule
+        ("survey, study", "Feasibility studies for two sites", "miss"),  # study -> studies
+        ("survey", "Panel of building surveyors", "hit"),  # -ors is not a plural
     ],
 )
 def test_contains_none_matches_whole_words(terms, title, expected):

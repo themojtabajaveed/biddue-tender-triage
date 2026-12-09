@@ -459,20 +459,49 @@ def _find_term(text: str, term: Any) -> re.Match[str] | None:
     digit just before or just after it), so `roof` does not match `proof` and `fire` does not
     match `ceasefire` or `firewall`. Spaces, punctuation, hyphens and underscores are
     boundaries: `fire` matches `fire-fighting`, `value` matches the flag `value_missing`.
-    One plural is allowed: a trailing `s` or `es` (`survey` matches `surveys`, `fire` matches
-    `fires`). Nothing else: no `-ing`, `-ed`, `-ors` or `y`/`ies` (`roof` does not match
-    `roofing`; list `roofing` too if you mean it). A phrase (`new build`) matches its words in
-    order with any whitespace between them; the plural applies to its last word. No stemming,
-    fuzzy matching or patterns from the rules file: the term is escaped and taken literally.
+
+    Plural, on the last word only: a trailing `s` or `es` (`survey` matches `surveys`, `fire`
+    matches `fires`), and `ies` for a consonant + `y` (`study` matches `studies`, `facility`
+    matches `facilities`; `survey` is vowel + `y`, so its plural is the `s` form). Nothing
+    else: no `-ing`, `-ed` or `-ors` (`roof` does not match `roofing`, `survey` does not match
+    `surveyors`; list each form you mean).
+
+    Words of a phrase: in the term and in the text, words are separated by whitespace or by
+    one hyphen or dash, and either counts as the other: `new build`, `new-build` and
+    `new–build` (en dash) all match each other, and so do `multi storey` and `Multi-Storey`.
+    A hyphen with spaces around it (`Lot 4 - Building`) separates clauses, not words, so it
+    does not join a phrase. Words are never joined: `help desk` does not match `helpdesk`.
+    A straight and a curly apostrophe count as the same (`client's` matches `Client’s`).
+
+    No stemming, fuzzy matching or patterns from the rules file: apart from those separators,
+    apostrophes and the plural, every character of the term is escaped and taken literally.
+    Every text the earlier rule matched is still matched; nothing that matched stops matching.
     """
-    words = str(term).split()
+    words = [w for w in re.split(rf"[\s{_DASHES}]+", str(term)) if w]
     if not words:
         return None
-    body = r"\s+".join(re.escape(w) for w in words)
-    return re.search(rf"(?<!{_ALNUM}){body}(?:s|es)?(?!{_ALNUM})", text, re.IGNORECASE)
+    *head, last = words
+    body = _WORD_SEPARATOR.join([*(_literal(w) for w in head), _with_plural(last)])
+    return re.search(rf"(?<!{_ALNUM}){body}(?!{_ALNUM})", text, re.IGNORECASE)
 
 
 _ALNUM = r"[^\W_]"  # a letter or digit, in any script
+# Hyphen, the Unicode hyphens and dashes, and minus. The ASCII hyphen goes last, so that inside
+# a character class it is a literal hyphen and not a range.
+_DASHES = "‐‑‒–—―−-"
+_WORD_SEPARATOR = rf"(?:\s+|[{_DASHES}])"
+_APOSTROPHES = "'‘’ʼ"  # straight, left and right single quote, modifier letter
+
+
+def _literal(word: str) -> str:
+    return "".join(f"[{_APOSTROPHES}]" if ch in _APOSTROPHES else re.escape(ch) for ch in word)
+
+
+def _with_plural(word: str) -> str:
+    forms = rf"{_literal(word)}(?:s|es)?"
+    if re.search(r"[^\W\daeiouy_]y$", word, re.IGNORECASE):  # consonant + y: study, studies
+        forms = rf"(?:{forms}|{_literal(word[:-1])}ies)"
+    return forms
 
 
 def _window(text: str, start: int, end: int) -> str:
