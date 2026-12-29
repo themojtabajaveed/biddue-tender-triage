@@ -15,6 +15,10 @@ picks, so they show the method, not accuracy. AI scoring is optional and has onl
 on a 12-call demo, not at scale; with `--ai`, notice text is sent to Google's Gemini API.
 Contracts Finder support is not yet checked against the live service.
 
+A static page built from this code's own output is at
+[themojtabajaveed.github.io/biddue-tender-triage](https://themojtabajaveed.github.io/biddue-tender-triage/):
+the quickstart digest it wrote, published unmodified, with the terminal output of that run.
+
 Built with AI coding assistance (Claude Code). Every change was tested, and I merged each one.
 
 The code is MIT licensed ([LICENSE](LICENSE)). A short write-up is in
