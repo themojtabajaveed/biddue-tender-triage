@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BidDue: tender triage on 86 real UK notices</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.55;
+         max-width: 56rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 .5rem; }
+  h2 { font-size: 1.15rem; margin: 2.2rem 0 .6rem; }
+  p, li { font-size: 1rem; }
+  .lead { font-size: 1.08rem; }
+  .note { border: 1px solid #b9b9b9; border-left: 4px solid #7a7a7a; border-radius: 4px;
+           padding: .8rem 1rem; margin: 1.2rem 0; background: rgba(127,127,127,.06); }
+  pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .82rem;
+         line-height: 1.45; padding: .9rem 1rem; overflow-x: auto; border-radius: 6px;
+         background: rgba(127,127,127,.12); border: 1px solid rgba(127,127,127,.35); }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em; }
+  a { color: #0b5cad; }
+  .cta { display: inline-block; margin: .3rem 0 .6rem; padding: .55rem .9rem; border-radius: 6px;
+          background: #0b5cad; color: #fff; text-decoration: none; font-weight: 600; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid rgba(127,127,127,.4);
+            font-size: .9rem; color: #555; }
+  @media (prefers-color-scheme: dark) { a { color: #7fb6f0; } footer { color: #aaa; } }
+</style>
+</head>
+<body>
+<h1>BidDue: tender triage on 86 real UK notices</h1>
+
+<p class="lead">BidDue reads UK public tender notices, scores each one against a firm's own written rules,
+and puts it in a tier with the reasons and the quoted evidence behind the score. It also writes a daily
+digest and same-day alerts, and replays the rules over past notices to compare them with the firm's earlier
+bid / no-bid decisions.</p>
+
+<p>This page is the output of the repository's own quickstart command, run on a fresh clone.</p>
+
+<div class="note">
+<p><strong>What is real here.</strong> The 86 notices are real Find a Tender releases recorded for 13 and 14
+October 2026 (Open Government Licence v3.0). The buying firm, its rules and the 24 past bid / no-bid picks are
+invented, so the replay numbers show the method, not accuracy. Nothing is emailed or posted: the digest and
+the alert are files. This is a working prototype with no customer results.</p>
+</div>
+
+<h2>How this page was made</h2>
+<pre>git clone https://github.com/themojtabajaveed/biddue-tender-triage
+cd biddue-tender-triage
+uv venv --python 3.12 .venv
+uv pip install -e ".[dev]"
+scripts/quickstart.sh          # offline: recorded notices, example rules, invented picks</pre>
+<p>Run on 29 December 2026. Everything below is copied from that run: the digest page is the file the command
+wrote, published unmodified, and the terminal output and replay summary are that run's own output.</p>
+
+<h2>The digest it wrote</h2>
+<p><a class="cta" href="digest-2026-10-14-1000.html">Open the digest</a></p>
+<p>From the file: <strong>75 new, 0 changed.</strong>. The digest lists the one T1 notice and the four T2
+notices with their score, buyer, value, deadline, the rules that fired, and the sentence quoted from the
+notice behind each scope match.</p>
+
+<h2>Terminal output of the quickstart</h2>
+<pre>== 1. Intake: recorded Find a Tender pages, read from disk (no network)
+[uk_fts] ok: fetched 86, new 75, updated 0, unchanged 7, duplicates 0, conflicts 0, raw-only 4, rejected 0, documents 0, requests 4
+
+== 2. Tiers from the example rules (T1 90+, T2 70-89, T3 below 70)
+T1   90  uk_fts:ocds-h6vhtk-077bad  Fire Risk Assessments - Domestic
+T2   90  uk_fts:ocds-h6vhtk-0786ea  The Friary Multi-Storey Car Park Refurbishment [capped: construction_works]
+T2   80  uk_fts:ocds-h6vhtk-06f8e3  Service, Maintenance and Repair of Fire Alarm Systems and Fire Fighting Systems
+T2   75  uk_fts:ocds-h6vhtk-0786ae  7926/27 Medical Gas Pipeline Authorising Engineer
+T2   75  uk_fts:ocds-h6vhtk-0786d9  RIBA Stage 1 Feasibility Study for William Aston Hall, Wrexham University
+   ... and 70 at T3. Every rule, per notice: out/quickstart/scores-explained.txt
+
+== 3. Digest and same-day T1 alerts (files only)
+digest written: out/quickstart/digest-2026-10-14-1000.txt (and .html). Dry run: written to a file only. Nothing was emailed or posted.
+1 alert(s) written
+  out/quickstart/alert-T1-ocds-h6vhtk-077bad-v1.txt
+Dry run: written to a file only. Nothing was emailed or posted.
+
+== 4. Key past picks by notice number, link or OCID
+22 of 24 resolved; labels written to out/quickstart/labels.csv (unresolved picks are commented out)
+# UNRESOLVED no_tender_notice: 096779-2026,no_bid,holdout,,a direct award notice: nothing to bid on
+# UNRESOLVED tender_not_stored: 096769-2026,bid,tune,,an award notice whose tender is not in the sample
+
+== 5. Replay on past notices (each notice scored 3 times)
+========================================================================
+ BidDue replay on past notices: SAMPLE DATA, INVENTED PICKS
+========================================================================
+ Rules: Example UK building services SME (synthetic buyer) v4
+   (217838620075)
+ Mapping: T1, T2 = bid, others = no_bid (fixed before the run)
+ Data: 86 recorded Find a Tender releases, 13-14 Oct 2026
+ Labels: 22 items scored (11 tune, 11 held out); 0 with no stored notice
+------------------------------------------------------------------------
+ What happened
+   3 of 22 notices stopped by a hard rule (no AI call)
+   0 held back from the AI: instruction-like wording in the notice
+   AI not used: rules only
+   AI rule results: 0 hit, 0 miss, 0 unsupported, 6 skipped, 38 unknown
+------------------------------------------------------------------------
+ Headline: held-out items
+   Agreement with past picks   9/11 = 82%
+   95% range                   52% to 95%
+   Skip everything (no_bid)    64%
+   Always saying &#x27;no_bid&#x27;      64%
+   Cohen&#x27;s kappa               0.56
+   Buyer bid:    rules bid 2, rules no_bid 2
+   Buyer no_bid: rules bid 0, rules no_bid 7
+   (tuning items, expect better: 9/11 = 82%)
+------------------------------------------------------------------------
+ Same verdict across 3 runs
+   Same tier in all 3          22/22 items
+   Same AI answer every time   0/0 notice-question pairs
+------------------------------------------------------------------------
+ Reading it
+   - Small sample: 11 items. One item moves agreement by 9 points; the
+     95% range above is the honest figure.
+   - A replay on past notices: agreement with past human picks, nothing
+     more.
+   - Invented picks and sample notices: it shows the method, not
+     results.
+========================================================================
+
+Files written to out/quickstart:
+alert-T1-ocds-h6vhtk-077bad-v1.txt
+digest-2026-10-14-1000.html
+digest-2026-10-14-1000.txt
+labels.csv
+lookup.txt
+replay-summary.txt
+replay.md
+sample.db
+scores-explained.txt
+scores.txt
+</pre>
+
+<footer>
+<p>Code, tests and docs: <a href="https://github.com/themojtabajaveed/biddue-tender-triage">github.com/themojtabajaveed/biddue-tender-triage</a> (MIT).
+Built with AI coding assistance.</p>
+<p>This page is static output from that run. It is not a running service, and nothing on it is a customer result.</p>
+</footer>
+</body>
+</html>
