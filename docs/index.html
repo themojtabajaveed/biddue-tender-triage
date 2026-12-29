@@ -68,6 +68,10 @@ details pre{border:0;border-top:1px solid var(--line);border-radius:0;margin:0}
 .callout strong{color:var(--ink)}
 footer{padding:44px 0 60px;font-size:14px}
 footer p{font-size:14px;margin:0 0 8px}
+.quote{border-left:3px solid var(--accent);padding:2px 0 2px 22px;margin:32px 0 0}
+.qlabel{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin:0}
+.quote blockquote{font-family:var(--serif);font-size:clamp(19px,2.2vw,26px);line-height:1.45;margin:12px 0 10px;color:var(--ink)}
+.quote figcaption{font-size:13px;color:var(--muted);margin:0}
 .actions{display:flex;gap:20px;flex-wrap:wrap;align-items:center;margin-top:26px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:11px 20px;border-radius:4px;
   background:var(--accent);color:var(--bg);text-decoration:none;font-size:14px;font-weight:600}
@@ -75,6 +79,9 @@ footer p{font-size:14px;margin:0 0 8px}
 .textlink{font-size:14px;min-height:44px;display:inline-flex;align-items:center}
 @media (max-width:760px){
   .wrap{padding:0 20px}
+  .nav{flex-wrap:nowrap;min-height:60px;gap:12px}
+  .wordmark{font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .navlinks{gap:14px;font-size:12px;flex-shrink:0}
   .hero{padding:44px 0 32px}
   .section{padding:40px 0}
   table.data thead{display:none}
@@ -160,7 +167,11 @@ footer p{font-size:14px;margin:0 0 8px}
         </tr>
     </tbody>
   </table>
-  <div class="callout"><p><strong>The sentence that earned the T1 notice its scope points</strong>, quoted from the notice itself: &ldquo;Fire Risk Assessments - Domestic The Council are looking for a suppler to…&rdquo;</p></div>
+  <figure class="quote">
+    <p class="qlabel">Quoted from the notice that scored 90: Fire Risk Assessments - Domestic, notice 096730-2026</p>
+    <blockquote>&ldquo;The Council are looking for a suppler to conduct Fire Risk Assessments for our Domestic housing stock.&rdquo;</blockquote>
+    <figcaption>The sentence the scope rule matched, taken from the recorded Find a Tender page in the repository.</figcaption>
+  </figure>
 </div></section>
 
 <section class="proof"><div class="wrap">
